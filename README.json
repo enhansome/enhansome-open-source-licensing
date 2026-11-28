@@ -21,7 +21,7 @@
                 "open_issues": 1880,
                 "owner": "aboutcode-org",
                 "repo": "scancode-toolkit",
-                "stars": 2683,
+                "stars": 2684,
                 "topics": [
                   "copyright",
                   "copyright-scan",
@@ -59,8 +59,8 @@
                 "id": 107540288,
                 "language": "Kotlin",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T19:23:30Z",
-                "open_issues": 326,
+                "last_commit": "2026-11-28T18:25:48Z",
+                "open_issues": 324,
                 "owner": "oss-review-toolkit",
                 "repo": "ort",
                 "stars": 2130,
@@ -143,7 +143,7 @@
                 "id": 120163244,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-27T12:45:45Z",
+                "last_commit": "2026-11-28T08:31:24Z",
                 "open_issues": 54,
                 "owner": "raimon49",
                 "repo": "pip-licenses",
@@ -223,8 +223,8 @@
                 "id": 303150412,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-10-25T13:44:43Z",
-                "open_issues": 13,
+                "last_commit": "2026-11-27T20:20:02Z",
+                "open_issues": 14,
                 "owner": "FHPythonUtils",
                 "repo": "LicenseCheck",
                 "stars": 116,
@@ -464,7 +464,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T20:04:31.150Z",
+    "last_updated": "2026-11-28T19:00:07.757Z",
     "original_repository_info": {
       "archived": false,
       "description": "Cool links, tools & papers related to Open Source Licensing",
