@@ -18,7 +18,7 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-25T14:28:57Z",
-                "open_issues": 1880,
+                "open_issues": 1883,
                 "owner": "aboutcode-org",
                 "repo": "scancode-toolkit",
                 "stars": 2684,
@@ -59,8 +59,8 @@
                 "id": 107540288,
                 "language": "Kotlin",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T18:25:48Z",
-                "open_issues": 324,
+                "last_commit": "2026-11-29T18:17:58Z",
+                "open_issues": 323,
                 "owner": "oss-review-toolkit",
                 "repo": "ort",
                 "stars": 2130,
@@ -143,7 +143,7 @@
                 "id": 120163244,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T08:31:24Z",
+                "last_commit": "2026-11-29T02:55:47Z",
                 "open_issues": 54,
                 "owner": "raimon49",
                 "repo": "pip-licenses",
@@ -464,7 +464,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T19:00:07.757Z",
+    "last_updated": "2026-11-29T19:27:01.783Z",
     "original_repository_info": {
       "archived": false,
       "description": "Cool links, tools & papers related to Open Source Licensing",
